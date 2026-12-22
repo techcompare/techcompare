@@ -1,24 +1,23 @@
+## Hi there, I’m Pranav 👋
 
-# Stuck On A Word
+**Indie Android & web developer  building small, practical tools under Daily Tools HQ.**
 
-Stuck On A Word is a fast, browser-based word puzzle desk with three tools:
+- 🔭 I’m currently working on **Android apps**: 
+- 🎓 I’m a **ACCA  student doing my internship
+- 🧩 I also built **[Informed Media](https://informedmedia.me)** and **[Stuck On A Word](https://github.com/techcompare/techcompare)**
+- 💬 Ask me anything
+- 📫 How to reach me: [workwithme785@gmail.com](mailto:workwithme785@gmail.com)
+- ⚡ Fun fact: I love tech
 
-- **Word Finder** for patterns, included or excluded letters, position filters, and Scrabble racks.
-- **Unscrambler** for full anagrams and shorter words that can be made from a set of tiles.
-- **Wordle Helper** for green, yellow, and grey clues, including repeated-letter handling.
+### 🛠️ Tech and tools
 
-The site is a static HTML, CSS, and JavaScript project. The public-domain ENABLE word list is loaded in the browser, so searches stay on the user’s device and do not require an account or backend.
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
-## Local preview
+### 📈 My GitHub activity
 
-Serve the repository from a local web server so the dictionary can be fetched:
-
-```bash
-python3 -m http.server 8000
-```
-
-Then open <http://localhost:8000>.
-
-## Deployment
-
-The project is configured for static hosting and includes a `netlify.toml` file. No build step or package installation is required.
+![Pranav’s contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=techcompare&theme=github-compact)

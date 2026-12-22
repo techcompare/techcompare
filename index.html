@@ -3,46 +3,35 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pranav | Android and web developer</title>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<title>Coming soon</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--bg:#f3f6fb;--ink:#14213d;--muted:#4d5a75;--line:#c9d3e6;--accent:#2747d9}
-@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#101a30;--ink:#eef2fb;--muted:#aab6d3;--line:#2c3a5c;--accent:#8fa6ff}}
+:root{color-scheme:light;--bg:#f3f6fb;--ink:#14213d;--muted:#4d5a75;--accent:#2747d9;--on:#fff}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#101a30;--ink:#eef2fb;--muted:#aab6d3;--accent:#8fa6ff;--on:#101a30}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "Source Sans 3",system-ui,sans-serif}
-main{max-width:46rem;margin:auto;padding:4rem 1.25rem}
-h1,h2{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.05}
-h1{font-size:clamp(2.8rem,11vw,5.5rem);font-weight:800;margin:0 0 1rem}
-h2{font-size:1.6rem;margin:3.5rem 0 .5rem}
-p{color:var(--muted);margin:.25rem 0}
-a{color:var(--accent);font-weight:600}
-a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-ul{list-style:none;padding:0;margin:0}
-li{border-top:1px solid var(--line);padding:1rem 0}
-img{max-width:100%;height:auto}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:2rem 1.25rem;background:var(--bg);color:var(--ink);font:18px/1.6 "Source Sans 3",system-ui,sans-serif;text-align:center}
+h1{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-size:clamp(3rem,13vw,7rem);line-height:1;margin:.5rem 0 1rem}
+p{color:var(--muted);max-width:32rem;margin:0 auto}
+.brand{color:var(--ink);font-weight:600}
+a{display:inline-block;margin-top:2rem;padding:.75rem 1.5rem;border-radius:6px;background:var(--accent);color:var(--on);font-weight:600;text-decoration:none}
+a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+
+:root,:root{color-scheme:dark;--bg:#1b1464;--ink:#fff;--muted:#d6d4ff;--accent:#ffd23f;--on:#1b1464}
+body{overflow-x:hidden;background:radial-gradient(circle at 15% 15%,#4b35d1,transparent 45%),radial-gradient(circle at 85% 85%,#c2286f,transparent 45%),#1b1464}
+h1{text-shadow:0 .07em 0 #ff5d8f}
+.tiles{display:flex;justify-content:center;gap:.75rem;margin-bottom:2rem}
+.tiles span{width:4.5rem;height:4.5rem;display:grid;place-items:center;border-radius:16px;font-weight:600;color:#1b1464;box-shadow:0 8px 0 #0006;animation:hop 2s ease-in-out infinite}
+.tiles span:nth-child(1){background:#ffd23f}
+.tiles span:nth-child(2){background:#3ee6c1;animation-delay:.25s}
+.tiles span:nth-child(3){background:#ff8fb3;animation-delay:.5s}
+@keyframes hop{50%{transform:translateY(-14px) rotate(-6deg)}}
+@media (prefers-reduced-motion:reduce){.tiles span{animation:none}}
 </style>
 </head>
 <body>
 <main>
-  <h1>Hi, I’m Pranav</h1>
-  <p>Indie Android and web developer building small, practical tools under Daily Tools HQ. I love tech.</p>
-
-  <h2>What I build</h2>
-  <ul>
-    <li><strong>Android apps</strong><p>An RSS news reader and a photo-to-ticket-stub memory keeper.</p></li>
-    <li><a href="https://informedmedia.me">Informed Media</a><p>A website I built.</p></li>
-    <li><a href="https://github.com/techcompare/techcompare">Stuck On A Word</a><p>A word finder, unscrambler and Wordle helper.</p></li>
-  </ul>
-
-  <h2>Tools I use</h2>
-  <p>Android, JavaScript, Next.js, Supabase, Cloudflare and Vercel.</p>
-
-  <h2>My GitHub activity</h2>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=techcompare&amp;theme=github-compact" alt="Graph of my recent GitHub contributions">
-
-  <h2>Ask me anything</h2>
-  <p><a href="mailto:workwithme785@gmail.com">workwithme785@gmail.com</a></p>
-  <p><a href="https://github.com/techcompare">See my GitHub profile</a></p>
+  <div class="tiles" aria-hidden="true"><span></span><span></span><span></span></div>
+  <h1>Coming soon</h1>
 </main>
 </body>
 </html>
